@@ -1,0 +1,15 @@
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="pink"><stop stop-color="#fa779e"/><stop offset=".43" stop-color="#ffbed2"/><stop offset=".7" stop-color="#ff90ae"/><stop offset="1" stop-color="#ed5588"/></linearGradient>
+<linearGradient id="in" x2="0" y2="1"><stop stop-color="#d53e77"/><stop offset=".6" stop-color="#ff95b1"/><stop offset="1" stop-color="#ffd4dc"/></linearGradient>
+<g id="slipper" stroke-linejoin="round">
+<path d="M-10 7C-12-6 11-7 11 7L14 47Q14 58 6 60H-5Q-13 60-13 49Z" fill="url(#pink)" stroke="#df527c" stroke-width="1.6"/>
+<path d="M-7 9Q-7 0 0 1T8 9L9 29Q1 38-8 29Z" fill="url(#in)" stroke="#ffe1e5" stroke-width="2"/>
+<path d="M-8 9L9 26M8 9L-8 26" stroke="#ffcede" stroke-width="4.5"/>
+<path d="M-10 53Q1 57 11 53" fill="none" stroke="#e35883" stroke-width="1.5"/>
+<path d="M0 34C-15 23-13 41 0 34C12 23 13 41 0 34L-3 42M0 34L5 41" fill="#ffeff2" stroke="#e55186" stroke-width="1.6" stroke-linecap="round"/>
+</g></defs>
+<path d="M46 33C40 24 38 4 54 8S76 17 64 36M44 34Q70 26 55 14Q42 5 32 15" fill="none" stroke="#fd82a5" stroke-width="5" stroke-linecap="round"/>
+<use href="#slipper" transform="translate(44 27) rotate(24)"/><use href="#slipper" transform="translate(61 30) rotate(-12)"/>
+<path fill="#ffb522" d="M16 17Q17 26 25 27Q17 28 16 37Q15 28 7 27Q15 26 16 17M86 8Q86 17 95 18Q86 19 86 28Q84 19 77 18Q85 17 86 8M89 49Q90 55 96 56Q90 57 89 63Q88 57 82 56Q88 55 89 49"/>
+</svg>
