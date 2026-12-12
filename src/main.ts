@@ -107,7 +107,7 @@ function renderStage() {
       : progress.index < progress.earned
         ? icon('check') + 'Learned'
         : icon('lock') + 'Next move'
-  const pose = '/poses/' + (viewing ?? progress.index) + '.webp'
+  const pose = import.meta.env.BASE_URL + 'poses/' + (viewing ?? progress.index) + '.webp'
   if (el('art').getAttribute('src') !== pose) el('art').setAttribute('src', pose)
   el('phase').textContent = viewing !== null || finished ? 'Complete' : guided() ? 'Guided' : 'Solo'
   el('move').textContent = l.move
@@ -299,14 +299,14 @@ function openMoves() {
     .slice(0, progress.earned)
     .map(
       (l, i) =>
-        `<button class="move-card" data-index="${i}"><img src="/poses/${i}.webp" alt=""><span>${l.move}<small>${l.style}</small></span>${icon('play')}</button>`,
+        `<button class="move-card" data-index="${i}"><img src="${import.meta.env.BASE_URL}poses/${i}.webp" alt=""><span>${l.move}<small>${l.style}</small></span>${icon('play')}</button>`,
     )
     .join('')
   open(
     'My moves',
     `<div class="collection">${icon('trophy')} ${progress.earned} of ${lessons.length} moves unlocked</div>` +
       (cards ||
-        `<div class="empty"><img src="/poses/0.webp" alt=""><h3>${lesson().move}</h3><p>Finish your first routine to earn this move.</p>
+        `<div class="empty"><img src="${import.meta.env.BASE_URL}poses/0.webp" alt=""><h3>${lesson().move}</h3><p>Finish your first routine to earn this move.</p>
     <button class="primary" id="back">Back to typing ${icon('next')}</button></div>`),
   )
   if (!cards) el('back').onclick = () => dialog.close()

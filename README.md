@@ -1,5 +1,7 @@
 # Type Dancer
 
+[Play Type Dancer on GitHub Pages](https://kindly.github.io/type-dancer/)
+
 An untimed Three.js typing game with 28 routines. Start with **F** and **J**. Type the highlighted character or tap the key on screen. A mistake keeps the same target, so there is no need to press Backspace.
 
 ## Run locally
@@ -22,6 +24,10 @@ The character, facial artwork and costumes are made in code in [model.ts](src/mo
 [lessons.ts](src/lessons.ts) holds the typing prompts and finger assignments. Each string is one screen of tiles. Only the first pass needs to be written out. The second is generated automatically. Spaces between screens are explicit in the lesson data. Each move name matches a choreography case in [stage.ts](src/stage.ts).
 
 Run `npm test` for curriculum and progression checks. Run `npm run test:browser` to build and test the complete game in Chromium. If a system Chromium is unavailable, install the Playwright browser with `npx playwright install chromium`. To regenerate collection thumbnails, run the dev server at localhost on port 5173 and run `node scripts/poses.mjs`.
+
+## GitHub Pages
+
+Run `npm run deploy` from a checkout with push access to publish the current game to the `gh-pages` branch. This builds into `dist-pages` with the `/type-dancer/` base path and leaves the root build in `dist` alone. GitHub Pages serves the root of `gh-pages`. Pushing source changes to `main` alone does not update the game.
 
 ## Studio artwork
 

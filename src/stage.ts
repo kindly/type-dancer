@@ -51,7 +51,7 @@ function stillStage(host: HTMLElement) {
     clearTimeout(timer)
     const style = lessons[index].style
     const pose = action === 'idle' ? style : action === 'retry' ? style + '-retry' : index
-    frame.src = '/poses/' + pose + '.webp'
+    frame.src = import.meta.env.BASE_URL + 'poses/' + pose + '.webp'
     if (action === 'step' || action === 'retry') {
       timer = window.setTimeout(() => play('idle', index), action === 'step' ? 650 : 950)
     }
