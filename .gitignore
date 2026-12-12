@@ -1,0 +1,9 @@
+node_modules/
+dist/
+test-results/
+playwright-report/
+dist-test/
+
+.env
+.env.*
+!.env.example
